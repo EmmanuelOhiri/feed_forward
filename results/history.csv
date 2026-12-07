@@ -1,0 +1,61 @@
+run,epoch,train_loss,val_acc
+"MLP, normal",1,1.6567,45.34
+"MLP, normal",2,1.4438,48.48
+"MLP, normal",3,1.3401,50.28
+"MLP, normal",4,1.2521,51.6
+"MLP, normal",5,1.1683,52.44
+"MLP, normal",6,1.0935,53.14
+"MLP, normal",7,1.0183,52.44
+"MLP, normal",8,0.9457,52.5
+"MLP, normal",9,0.8815,52.38
+"MLP, normal",10,0.8186,52.44
+"MLP, normal",11,0.7412,52.64
+"MLP, normal",12,0.6923,53.0
+"MLP, normal",13,0.6361,53.08
+"MLP, normal",14,0.5979,52.1
+"MLP, normal",15,0.537,52.38
+"MLP, pixels shuffled",1,1.6601,45.62
+"MLP, pixels shuffled",2,1.4458,48.06
+"MLP, pixels shuffled",3,1.3374,51.26
+"MLP, pixels shuffled",4,1.2454,51.24
+"MLP, pixels shuffled",5,1.1634,51.14
+"MLP, pixels shuffled",6,1.0923,52.24
+"MLP, pixels shuffled",7,1.0153,52.36
+"MLP, pixels shuffled",8,0.9451,52.06
+"MLP, pixels shuffled",9,0.8805,51.26
+"MLP, pixels shuffled",10,0.8207,52.22
+"MLP, pixels shuffled",11,0.7539,52.02
+"MLP, pixels shuffled",12,0.6936,51.88
+"MLP, pixels shuffled",13,0.6379,51.84
+"MLP, pixels shuffled",14,0.5882,51.78
+"MLP, pixels shuffled",15,0.5493,51.88
+"CNN, normal",1,1.4162,59.74
+"CNN, normal",2,1.0045,65.08
+"CNN, normal",3,0.8183,70.3
+"CNN, normal",4,0.6887,72.62
+"CNN, normal",5,0.5809,75.16
+"CNN, normal",6,0.4908,75.9
+"CNN, normal",7,0.4022,75.68
+"CNN, normal",8,0.3184,75.2
+"CNN, normal",9,0.2478,74.12
+"CNN, normal",10,0.1953,74.46
+"CNN, normal",11,0.1437,74.62
+"CNN, normal",12,0.1224,75.9
+"CNN, normal",13,0.1056,74.9
+"CNN, normal",14,0.0843,74.86
+"CNN, normal",15,0.0803,74.84
+"CNN, pixels shuffled",1,1.8885,40.36
+"CNN, pixels shuffled",2,1.5713,45.98
+"CNN, pixels shuffled",3,1.4404,48.78
+"CNN, pixels shuffled",4,1.3554,49.76
+"CNN, pixels shuffled",5,1.2681,50.7
+"CNN, pixels shuffled",6,1.1957,51.22
+"CNN, pixels shuffled",7,1.1188,50.76
+"CNN, pixels shuffled",8,1.0377,50.0
+"CNN, pixels shuffled",9,0.9679,51.8
+"CNN, pixels shuffled",10,0.8947,51.36
+"CNN, pixels shuffled",11,0.8058,50.78
+"CNN, pixels shuffled",12,0.7284,50.36
+"CNN, pixels shuffled",13,0.6512,49.12
+"CNN, pixels shuffled",14,0.5874,49.44
+"CNN, pixels shuffled",15,0.502,48.7

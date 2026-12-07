@@ -1,0 +1,51 @@
+{
+  "results": [
+    {
+      "run": "Baseline (512, 256)",
+      "params": 1707274,
+      "best_epoch": 6,
+      "val_acc": 53.14,
+      "test_acc": 52.06,
+      "seconds": 19.8
+    },
+    {
+      "run": "Wider (2048, 1024)",
+      "params": 8401930,
+      "best_epoch": 24,
+      "val_acc": 53.6,
+      "test_acc": 52.83,
+      "seconds": 51.0
+    },
+    {
+      "run": "Deeper (5 x 512)",
+      "params": 2629130,
+      "best_epoch": 11,
+      "val_acc": 54.48,
+      "test_acc": 53.7,
+      "seconds": 29.7
+    },
+    {
+      "run": "Wider + dropout",
+      "params": 8401930,
+      "best_epoch": 25,
+      "val_acc": 51.84,
+      "test_acc": 51.18,
+      "seconds": 54.0
+    },
+    {
+      "run": "Wider + dropout + augmentation",
+      "params": 8401930,
+      "best_epoch": 30,
+      "val_acc": 49.22,
+      "test_acc": 48.47,
+      "seconds": 58.3
+    }
+  ],
+  "epochs": 30,
+  "seed": 0,
+  "lr": 0.001,
+  "batch_size": 128,
+  "device": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "dry_run": false
+}

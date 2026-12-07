@@ -1,0 +1,73 @@
+device: cuda  train: 45000  validation: 5000  test: 10000
+  MLP, normal            epoch  1  train loss 1.657  val 45.3%
+  MLP, normal            epoch  2  train loss 1.444  val 48.5%
+  MLP, normal            epoch  3  train loss 1.340  val 50.3%
+  MLP, normal            epoch  4  train loss 1.252  val 51.6%
+  MLP, normal            epoch  5  train loss 1.168  val 52.4%
+  MLP, normal            epoch  6  train loss 1.093  val 53.1%
+  MLP, normal            epoch  7  train loss 1.018  val 52.4%
+  MLP, normal            epoch  8  train loss 0.946  val 52.5%
+  MLP, normal            epoch  9  train loss 0.882  val 52.4%
+  MLP, normal            epoch 10  train loss 0.819  val 52.4%
+  MLP, normal            epoch 11  train loss 0.741  val 52.6%
+  MLP, normal            epoch 12  train loss 0.692  val 53.0%
+  MLP, normal            epoch 13  train loss 0.636  val 53.1%
+  MLP, normal            epoch 14  train loss 0.598  val 52.1%
+  MLP, normal            epoch 15  train loss 0.537  val 52.4%
+MLP, normal: test accuracy 52.1% (best validation epoch 6), 11 s
+  MLP, pixels shuffled   epoch  1  train loss 1.660  val 45.6%
+  MLP, pixels shuffled   epoch  2  train loss 1.446  val 48.1%
+  MLP, pixels shuffled   epoch  3  train loss 1.337  val 51.3%
+  MLP, pixels shuffled   epoch  4  train loss 1.245  val 51.2%
+  MLP, pixels shuffled   epoch  5  train loss 1.163  val 51.1%
+  MLP, pixels shuffled   epoch  6  train loss 1.092  val 52.2%
+  MLP, pixels shuffled   epoch  7  train loss 1.015  val 52.4%
+  MLP, pixels shuffled   epoch  8  train loss 0.945  val 52.1%
+  MLP, pixels shuffled   epoch  9  train loss 0.880  val 51.3%
+  MLP, pixels shuffled   epoch 10  train loss 0.821  val 52.2%
+  MLP, pixels shuffled   epoch 11  train loss 0.754  val 52.0%
+  MLP, pixels shuffled   epoch 12  train loss 0.694  val 51.9%
+  MLP, pixels shuffled   epoch 13  train loss 0.638  val 51.8%
+  MLP, pixels shuffled   epoch 14  train loss 0.588  val 51.8%
+  MLP, pixels shuffled   epoch 15  train loss 0.549  val 51.9%
+MLP, pixels shuffled: test accuracy 52.6% (best validation epoch 7), 10 s
+  CNN, normal            epoch  1  train loss 1.416  val 59.7%
+  CNN, normal            epoch  2  train loss 1.005  val 65.1%
+  CNN, normal            epoch  3  train loss 0.818  val 70.3%
+  CNN, normal            epoch  4  train loss 0.689  val 72.6%
+  CNN, normal            epoch  5  train loss 0.581  val 75.2%
+  CNN, normal            epoch  6  train loss 0.491  val 75.9%
+  CNN, normal            epoch  7  train loss 0.402  val 75.7%
+  CNN, normal            epoch  8  train loss 0.318  val 75.2%
+  CNN, normal            epoch  9  train loss 0.248  val 74.1%
+  CNN, normal            epoch 10  train loss 0.195  val 74.5%
+  CNN, normal            epoch 11  train loss 0.144  val 74.6%
+  CNN, normal            epoch 12  train loss 0.122  val 75.9%
+  CNN, normal            epoch 13  train loss 0.106  val 74.9%
+  CNN, normal            epoch 14  train loss 0.084  val 74.9%
+  CNN, normal            epoch 15  train loss 0.080  val 74.8%
+CNN, normal: test accuracy 75.9% (best validation epoch 6), 29 s
+  CNN, pixels shuffled   epoch  1  train loss 1.889  val 40.4%
+  CNN, pixels shuffled   epoch  2  train loss 1.571  val 46.0%
+  CNN, pixels shuffled   epoch  3  train loss 1.440  val 48.8%
+  CNN, pixels shuffled   epoch  4  train loss 1.355  val 49.8%
+  CNN, pixels shuffled   epoch  5  train loss 1.268  val 50.7%
+  CNN, pixels shuffled   epoch  6  train loss 1.196  val 51.2%
+  CNN, pixels shuffled   epoch  7  train loss 1.119  val 50.8%
+  CNN, pixels shuffled   epoch  8  train loss 1.038  val 50.0%
+  CNN, pixels shuffled   epoch  9  train loss 0.968  val 51.8%
+  CNN, pixels shuffled   epoch 10  train loss 0.895  val 51.4%
+  CNN, pixels shuffled   epoch 11  train loss 0.806  val 50.8%
+  CNN, pixels shuffled   epoch 12  train loss 0.728  val 50.4%
+  CNN, pixels shuffled   epoch 13  train loss 0.651  val 49.1%
+  CNN, pixels shuffled   epoch 14  train loss 0.587  val 49.4%
+  CNN, pixels shuffled   epoch 15  train loss 0.502  val 48.7%
+CNN, pixels shuffled: test accuracy 51.6% (best validation epoch 9), 28 s
+CIFAR-10 test accuracy (10 classes, chance = 10%), 15 epochs, seed 0
+run                       parameters   test accuracy
+MLP, normal                1,707,274           52.1%
+MLP, pixels shuffled       1,707,274           52.6%
+CNN, normal                  620,362           75.9%
+CNN, pixels shuffled         620,362           51.6%
+Tesla T4, torch 2.14.1+cu130, 2605 s total
+saved results.json and history.csv

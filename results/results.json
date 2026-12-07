@@ -1,0 +1,43 @@
+{
+  "results": [
+    {
+      "run": "MLP, normal",
+      "params": 1707274,
+      "best_epoch": 6,
+      "val_acc": 53.14,
+      "test_acc": 52.06,
+      "seconds": 10.8
+    },
+    {
+      "run": "MLP, pixels shuffled",
+      "params": 1707274,
+      "best_epoch": 7,
+      "val_acc": 52.36,
+      "test_acc": 52.65,
+      "seconds": 10.4
+    },
+    {
+      "run": "CNN, normal",
+      "params": 620362,
+      "best_epoch": 6,
+      "val_acc": 75.9,
+      "test_acc": 75.86,
+      "seconds": 29.4
+    },
+    {
+      "run": "CNN, pixels shuffled",
+      "params": 620362,
+      "best_epoch": 9,
+      "val_acc": 51.8,
+      "test_acc": 51.64,
+      "seconds": 28.1
+    }
+  ],
+  "epochs": 15,
+  "seed": 0,
+  "lr": 0.001,
+  "batch_size": 128,
+  "device": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "dry_run": false
+}
